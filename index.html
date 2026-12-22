@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRAME | Rate what you watch</title>
+<meta name="description" content="FRAME is a movie rating and recommendation site. Rate films from 1 to 5 and get picks based on your taste.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span>Loading the catalogue</span><b id="pct">0</b></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a href="#/" class="logo" aria-label="FRAME home">FRAME<i>.</i></a>
+  <nav class="links" id="links" aria-label="Main"></nav>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-controls="links" aria-expanded="false">+</button>
+</header>
+<main id="view"></main>
+<footer><div class="wrap"><div class="big-t" aria-hidden="true">Frame.</div>
+<p><span>ICT Movie Recommendation System. Institute of Business Management, College of Computer Science &amp; Information Systems.</span><span>Prototype for classroom use. Data is stored in this browser.</span></p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/seed.js"></script>
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
