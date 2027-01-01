@@ -1,0 +1,10 @@
+UserID,DisplayName,Email,PasswordHash,Role,JoinedOn
+1,Admin,admin@frame.local,2853f16d,admin,2026-08-01
+2,Aaban,aaban@frame.local,86f72401,user,2026-08-01
+3,Sara,sara@frame.local,86f72401,user,2026-08-01
+4,Hamza,hamza@frame.local,86f72401,user,2026-08-01
+5,Ayesha,ayesha@frame.local,86f72401,user,2026-08-01
+6,Bilal,bilal@frame.local,86f72401,user,2026-08-01
+7,Zoya,zoya@frame.local,86f72401,user,2026-08-01
+8,Omar,omar@frame.local,86f72401,user,2026-08-01
+9,Hina,hina@frame.local,86f72401,user,2026-08-01
